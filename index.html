@@ -26,10 +26,51 @@
     </div>
   </nav>
 
-  <div class="container mt-5">
-    <h1>Imane Sriri</h1>
-    <p>Étudiante en BUT Réseaux et Télécommunications</p>
+ <header class="container hero">
+  <div class="row align-items-center">
+
+    <div class="col-lg-6">
+      <p class="status">● online</p>
+      <h1>Imane Sriri</h1>
+      <p class="role">Étudiante en BUT Réseaux et Télécommunications</p>
+      <a class="btn btn-info" href="cv.html">Voir mon CV</a>
+    </div>
+
+    <div class="col-lg-6 d-none d-md-block">
+      <svg class="topologie" viewBox="0 0 500 420">
+        <line x1="250" y1="210" x2="100" y2="90"></line>
+        <line x1="250" y1="210" x2="410" y2="120"></line>
+        <line x1="250" y1="210" x2="270" y2="355"></line>
+        <circle r="5" fill="#06b6d4">
+  <animateMotion dur="3s" repeatCount="indefinite" path="M250 210 L100 90"></animateMotion>
+</circle>
+<circle r="5" fill="#06b6d4">
+  <animateMotion dur="3.6s" repeatCount="indefinite" path="M250 210 L410 120"></animateMotion>
+</circle>
+<circle r="5" fill="#06b6d4">
+  <animateMotion dur="4.2s" repeatCount="indefinite" path="M250 210 L270 355"></animateMotion>
+</circle>
+
+        <circle class="routeur" cx="250" cy="210" r="60"></circle>
+        <text x="250" y="215">Routeur</text>
+
+        <a href="cv.html">
+          <rect class="noeud" x="30" y="55" width="140" height="70" rx="14"></rect>
+          <text x="100" y="97">CV</text>
+        </a>
+        <a href="portfolio.html">
+          <rect class="noeud" x="340" y="85" width="145" height="70" rx="14"></rect>
+          <text x="412" y="127">Portfolio</text>
+        </a>
+        <a href="projets.html">
+          <rect class="noeud" x="200" y="320" width="140" height="70" rx="14"></rect>
+          <text x="270" y="362">Projets</text>
+        </a>
+      </svg>
+    </div>
+
   </div>
+</header>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

@@ -12,3 +12,89 @@ h1 {
 .navbar {
   background-color: #1e293b !important;
 }
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+
+.status {
+  color: #22c55e;
+}
+
+.role {
+  color: #94a3b8;
+  font-size: 1.3rem;
+}
+
+.topologie {
+  width: 100%;
+}
+
+.topologie line {
+  stroke: #334155;
+  stroke-width: 2;
+}
+
+.topologie text {
+  fill: #e2e8f0;
+  font-size: 20px;
+  text-anchor: middle;
+}
+
+.routeur {
+  fill: #1e293b;
+  stroke: #06b6d4;
+  stroke-width: 2;
+}
+
+.noeud {
+  fill: #1e293b;
+  stroke: #334155;
+  stroke-width: 2;
+}
+
+.topologie a:hover .noeud {
+  stroke: #06b6d4;
+}
+.topologie a {
+  text-decoration: none;
+}
+.page {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+h2 {
+  color: #06b6d4;
+  font-size: 1.4rem;
+  margin: 2rem 0 1rem;
+}
+
+.carte-cv {
+  background-color: #1e293b;
+  border-left: 3px solid #06b6d4;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.carte-cv h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.carte-cv p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.carte-cv .date {
+  color: #06b6d4;
+  font-size: 0.85rem;
+}
+
+.liste-cv {
+  color: #cbd5e1;
+  padding-left: 1.2rem;
+}
